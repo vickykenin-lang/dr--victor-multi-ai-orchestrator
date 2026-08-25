@@ -1,0 +1,32 @@
+{
+  "department": "VISION",
+  "updated": "2026-08-21T23:55+05:30",
+  "overall": "production",
+  "phase": "EP001_stills",
+  "omniroute": "off_deferred",
+  "router": null,
+  "agents": {
+    "ceo": "Victor (Grok)",
+    "gemini_roles": ["topic", "script", "prompts", "images", "youtube_copy"],
+    "deepseek_roles": ["script_qc", "continuity", "stills_qc", "prepublish", "risk"]
+  },
+  "isolation": "separate_from_AURA2",
+  "platform": "YouTube_only",
+  "current_episode": "EP001_Last_Delivery",
+  "episode_status": {
+    "topic": "approved_C",
+    "characters": "done",
+    "script": "founder_ok",
+    "shot_list": "done",
+    "stills": "gemini_prompts_ready",
+    "stills_qc": "deepseek",
+    "video": "after_stills",
+    "youtube": "pending_channel"
+  },
+  "next": [
+    "Generate EP001 stills with Gemini (PROMPTS_GEMINI.md)",
+    "DeepSeek QC on stills",
+    "Founder visual OK",
+    "Video phase"
+  ]
+}

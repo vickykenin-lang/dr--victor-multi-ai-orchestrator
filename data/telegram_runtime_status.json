@@ -1,0 +1,42 @@
+{
+  "schema_version": 2,
+  "department": "Dr. Victor",
+  "checked_at_utc": "2026-08-25T07:25:22+00:00",
+  "state": "TELEGRAM_FOREIGN_BOT_DETECTED",
+  "binding_scope": "DIAGNOSTIC_FOREIGN",
+  "binding_allowed": false,
+  "credential_presence": {
+    "victor_bot_token": "EMPTY",
+    "diagnostic_rio_bot_token": "SET",
+    "selected_token_env": "TELEGRAM_BOT_TOKEN_RIO",
+    "selected_chat_ids": {
+      "TELEGRAM_CHAT_ID_RIO": "SET",
+      "TELEGRAM_CHAT_ID_RIO_UI": "SET"
+    }
+  },
+  "bot_identity": {
+    "health": "HEALTHY",
+    "username": "rio_sallerior_bot",
+    "first_name": "RIO Affiliate Bot",
+    "is_bot": true
+  },
+  "chat_health": [
+    {
+      "credential_env": "TELEGRAM_CHAT_ID_RIO",
+      "health": "HEALTHY",
+      "chat_type": "channel",
+      "title": "RIO Alerts",
+      "username": null
+    },
+    {
+      "credential_env": "TELEGRAM_CHAT_ID_RIO_UI",
+      "health": "HEALTHY",
+      "chat_type": "private",
+      "title": null,
+      "username": null
+    }
+  ],
+  "secret_values_exposed": false,
+  "message_sent": false,
+  "updates_consumed": false
+}
