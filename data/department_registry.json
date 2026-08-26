@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "authority": "Founder Vicky",
   "orchestrator": "Dr. Victor",
   "credential_policy": "department_scoped_only",
@@ -12,7 +12,7 @@
     "configured": false
   },
   "departments": [
-    {"id":"aura2","name":"AURA / AURA2","status":"UNVERIFIED","credentials_scope":"department_only"},
+    {"id":"aura3","name":"AURA 3.0","repository":"vickykenin-lang/aura-3.0","status":"HANDOVER_READY_NOT_CONNECTED","victor_connection":"NOT_VERIFIED","live_certification":"NOT_VERIFIED","credentials_scope":"department_only","supersedes":"aura2","truth_note":"AURA3 repository and Victor contract are registered. Real transport/E2E evidence is still required before CONNECTED or LIVE may be claimed."},
     {"id":"rio","name":"RIO","status":"UNVERIFIED","credentials_scope":"department_only"},
     {"id":"oracle","name":"ORACLE","status":"UNVERIFIED","credentials_scope":"department_only"},
     {"id":"bubblebee","name":"Bubblebee","status":"UNVERIFIED","credentials_scope":"department_only"},
